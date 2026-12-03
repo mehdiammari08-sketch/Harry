@@ -1,0 +1,6 @@
+{
+  "name": "Natura · Atelier 3D Interactif",
+  "description": "Expérience 3D interactive et réponses vidéo IA sur la fabrication du baume à lèvres naturel Natura (90% naturel, Vitamine E, fabriqué au Maroc).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
